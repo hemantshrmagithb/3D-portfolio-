@@ -29,4 +29,4 @@ Publish the contents of `dist/` at the root of a host that supports single-page 
 
 ## Credits
 
-The original 3D engine and artwork are by [ITom](https://github.com/ITomPoland/portfolio-itom). See [LICENSE](LICENSE) for the MIT notice and portfolio content credit.
+See [LICENSE](LICENSE) for the MIT notice and portfolio content credit.
